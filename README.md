@@ -87,7 +87,7 @@ con un accuracy promedio de:
 | `entrenar_modelos.py` | Entrenamiento y evaluación de modelos |
 | `dataset.csv` | Dataset individual |
 | `dataset_grupo.csv` | Dataset grupal utilizado para entrenamiento |
-| `modelo_final.joblib` | Modelo final exportado |
+| `c05859_LuisEnrique_Pereira.joblib` | Modelo final exportado |
 | `proyecto_IA.pdf` | Informe del proyecto |
 
 ---
